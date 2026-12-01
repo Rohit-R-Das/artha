@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --color-background: #07080a;
+  --color-foreground: #e8eaee;
+  --color-card: #101318;
+  --color-card-foreground: #e8eaee;
+  --color-popover: #161a20;
+  --color-popover-foreground: #e8eaee;
+  --color-primary: #c5ccd6;
+  --color-primary-foreground: #0b0d10;
+  --color-secondary: #1a1e26;
+  --color-secondary-foreground: #e8eaee;
+  --color-muted: #1a1e26;
+  --color-muted-foreground: #8b919c;
+  --color-accent: #1e242e;
+  --color-accent-foreground: #e8eaee;
+  --color-destructive: #e05d5d;
+  --color-destructive-foreground: #fff5f5;
+  --color-border: rgb(255 255 255 / 0.08);
+  --color-input: rgb(255 255 255 / 0.1);
+  --color-ring: #c5ccd6;
+  --color-buy: #3dba84;
+  --color-sell: #e05d5d;
+  --color-watch: #c4a35a;
+  --color-surface: #12151a;
+  --color-surface-2: #181c24;
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius: 8px;
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+  body { min-height: 100dvh; background: var(--color-background); }
+  button:not(:disabled), [role="button"]:not(:disabled) { cursor: pointer; }
+}
