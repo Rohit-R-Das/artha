@@ -1,0 +1,10 @@
+node_modules
+.vercel
+.output
+dist
+screenshots
+artifacts
+*.log
+.env
+.env.*
+.DS_Store
